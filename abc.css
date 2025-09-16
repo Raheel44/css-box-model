@@ -1,0 +1,23 @@
+#container1{
+background-color: aqua;
+border-bottom-right-radius: 20%;
+font-size: 70px;
+margin: 40px;
+padding: 20px;
+border: 2px solid black;
+width: 300px;
+height: 300px;
+border-style: double dotted;
+border-bottom-left-radius: 20%;
+
+
+}
+#container2{
+ background-color: blueviolet;
+ margin: 40px;
+ padding: 70px;
+ width:400px;
+ height: 1em;
+  font-size: 250%;
+ border-style: double double dashed;
+} 
